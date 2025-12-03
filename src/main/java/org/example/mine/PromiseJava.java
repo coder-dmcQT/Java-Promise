@@ -6,6 +6,13 @@ import java.util.function.Function;
 
 public class PromiseJava<T> {
 
+    public enum PromiseJavaStatus  {
+        pending,
+        success,
+        failure
+    }
+
+
     private PromiseJavaStatus status = PromiseJavaStatus.pending;
 
     private T result = null;
